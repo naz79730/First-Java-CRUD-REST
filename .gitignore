@@ -33,3 +33,6 @@ build/
 
 ### macOS ###
 .DS_Store
+
+### Local tool settings ###
+.claude/settings.local.json
